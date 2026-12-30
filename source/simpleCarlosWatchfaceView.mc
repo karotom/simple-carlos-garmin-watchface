@@ -18,7 +18,6 @@ class simpleCarlosWatchfaceView extends WatchUi.WatchFace {
     private var cachedDateStr as String = "";
     private var cachedStepsStr as String = "0";
     private var cachedStepsTextWidth as Number = 0;
-    private var stepsIconWidth as Number = 16;
 
     // Stałe wymiary ekranu (280x280 dla Fenix 8 51mm Solar)
     private var width as Number = 280;
@@ -40,9 +39,6 @@ class simpleCarlosWatchfaceView extends WatchUi.WatchFace {
         centerY = height / 2;
 
         iconsFont = WatchUi.loadResource(Rez.Fonts.IconsFont) as WatchUi.FontResource;
-        if (iconsFont != null) {
-            stepsIconWidth = dc.getTextWidthInPixels("s", iconsFont);
-        }
 
         var timeFont = Graphics.FONT_NUMBER_THAI_HOT;
         hourWidth = dc.getTextWidthInPixels("00", timeFont);
