@@ -7,7 +7,7 @@ import Toybox.Time;
 using Toybox.Time.Gregorian;
 import Toybox.WatchUi;
 
-class fenix8_watchface_20_12_2026View extends WatchUi.WatchFace {
+class simpleCarlosWatchfaceView extends WatchUi.WatchFace {
 
     private var isAwake as Boolean = true;
     private var iconsFont as WatchUi.FontResource?;

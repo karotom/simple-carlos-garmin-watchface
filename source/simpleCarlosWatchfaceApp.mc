@@ -2,7 +2,7 @@ import Toybox.Application;
 import Toybox.Lang;
 import Toybox.WatchUi;
 
-class fenix8_watchface_20_12_2026App extends Application.AppBase {
+class simpleCarlosWatchfaceApp extends Application.AppBase {
 
     function initialize() {
         AppBase.initialize();
@@ -18,7 +18,7 @@ class fenix8_watchface_20_12_2026App extends Application.AppBase {
 
     // Return the initial view of your application here
     function getInitialView() as [Views] or [Views, InputDelegates] {
-        return [ new fenix8_watchface_20_12_2026View() ];
+        return [ new simpleCarlosWatchfaceView() ];
     }
 
     // New app settings have been received so trigger a UI update
@@ -28,6 +28,6 @@ class fenix8_watchface_20_12_2026App extends Application.AppBase {
 
 }
 
-function getApp() as fenix8_watchface_20_12_2026App {
-    return Application.getApp() as fenix8_watchface_20_12_2026App;
+function getApp() as simpleCarlosWatchfaceApp {
+    return Application.getApp() as simpleCarlosWatchfaceApp;
 }
