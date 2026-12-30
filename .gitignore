@@ -1,0 +1,15 @@
+# Pliki kompilacji Garmin Connect IQ
+bin/
+gen/
+mir/
+internal-mir/
+*.prg
+*.prg.debug.xml
+*.iq
+*-settings.json
+
+# Klucz deweloperski (gdybyś go tam kiedyś wrzucił)
+*.der
+
+# Ustawienia edytora VS Code
+.vscode/
